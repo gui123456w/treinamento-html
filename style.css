@@ -1,0 +1,33 @@
+body {
+    background-color: rgba(238, 16, 120, 0.973);   
+    font-size: 30px;
+}
+
+ul {
+    background-color: rgb(236, 203, 223);
+    font-size: 30px;
+    color: antiquewhite;
+}
+h1 {
+    color: rgb(165, 42, 42) ; font-size: 35px; 
+    border-style: outset; border-width: 10px; border-color: black;
+}
+
+li{
+    color: rgb(0, 0, 0) ;
+}
+.carro{
+    color: rgb(234, 238, 2);
+}
+#cabecinha{
+    background-color: rgb(37, 4, 4);
+}
+.planeta h1 {
+    font-size: 50px ; color: aliceblue;
+
+}
+.planeta ul li {
+    color: navy;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
